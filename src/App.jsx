@@ -1,6 +1,6 @@
 import React from 'react'
-import Hero from './components/Hero/Hero'
-import Navbar from './components/Navbar/Navbar.Jsx'
+import Hero from './components/Heropages/Hero'
+import Navbar from './components/Navbarpage/Navbar.Jsx'
 
 
 const App = () => {

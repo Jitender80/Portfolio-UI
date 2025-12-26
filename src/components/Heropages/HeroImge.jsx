@@ -6,7 +6,7 @@ const HeroImage = () => {
       <img
         src={img2}
         alt="hero"
-        className="w-[300px] h-[400px] rounded-2xl object-contain"
+        className=" w-75 h-100 rounded-2xl object-contain"
       />
     </div>
   );
